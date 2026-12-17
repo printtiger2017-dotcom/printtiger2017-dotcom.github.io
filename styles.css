@@ -471,9 +471,24 @@ textarea {
 }
 
 .ai-copy p {
-  margin: 0 0 1rem;
+  margin: 0 0 0.9rem;
   font-size: 0.95rem;
   color: #e0f2fe;
+}
+
+.ai-reminder {
+  margin: 0 0 1rem;
+  padding: 0.68rem 0.95rem;
+  border-radius: 10px;
+  background: rgba(254, 243, 199, 0.16);
+  border: 1px solid rgba(253, 224, 71, 0.48);
+  color: #fef9c3;
+  font-size: 0.86rem;
+  line-height: 1.55;
+}
+
+.ai-reminder strong {
+  color: #fde047;
 }
 
 .ai-tags {
