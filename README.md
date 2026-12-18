@@ -55,7 +55,9 @@
 - `index.html`：網站主頁面（含 SEO、Google 地圖、快速詢價單與 LINE 整合）
 - `styles.css`：版面樣式與電腦／手機響應式設計（RWD）
 - `script.js`：手機選單、服務快捷帶入與線上詢價清單產生器
-- `assets/favicon.svg`：`zttp` 網站分頁圖示
+- `assets/logo-full.png`：榮太整合印刷正式官方橫式 Logo 與標準字（深藍去背版，用於導覽列與聯絡卡片）
+- `assets/logo-full-white.png`：榮太整合印刷正式官方橫式 Logo 與標準字（純白去背版，用於深色頁尾）
+- `assets/favicon.png`：正式官方 `zttp` 標誌分頁圖示
 - `assets/hero-studio.jpg`：首頁主視覺圖片
 - `assets/service-stickers.jpg`：01 數位貼紙展示圖
 - `assets/service-binding.jpg`：02 影印裝訂展示圖
