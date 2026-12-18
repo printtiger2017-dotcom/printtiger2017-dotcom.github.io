@@ -697,6 +697,24 @@ textarea {
   border-color: #cbd5e1;
 }
 
+.service-card-featured {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: stretch;
+}
+
+.service-card-featured .service-media {
+  aspect-ratio: auto;
+  min-height: 320px;
+  height: 100%;
+}
+
+.service-card-featured .service-body {
+  padding: 2rem 2.1rem;
+  justify-content: center;
+}
+
 .service-media {
   position: relative;
   aspect-ratio: 16 / 10;
@@ -1573,6 +1591,21 @@ textarea {
   .other-print-banner,
   .contact-grid {
     grid-template-columns: 1fr;
+  }
+
+  .service-card-featured {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .service-card-featured .service-media {
+    aspect-ratio: 16 / 10;
+    min-height: 0;
+    height: auto;
+  }
+
+  .service-card-featured .service-body {
+    padding: 1.6rem 1.7rem 1.7rem;
   }
 
   .ai-card {
