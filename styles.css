@@ -1237,12 +1237,27 @@ textarea {
   content: "−";
 }
 
-.faq-item p {
+.faq-item p,
+.faq-content {
   margin: 0.85rem 0 0;
   padding-top: 0.85rem;
   border-top: 1px solid var(--border);
   color: var(--ink-secondary);
   font-size: 0.95rem;
+}
+
+.faq-bullet-list {
+  margin: 0;
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.faq-note-title {
+  margin: 0.75rem 0 0.35rem;
+  font-weight: 700;
+  color: var(--ink);
 }
 
 /* Contact & Quote Section */
