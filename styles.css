@@ -1260,6 +1260,10 @@ textarea {
   color: var(--ink);
 }
 
+.faq-note-title:first-child {
+  margin-top: 0;
+}
+
 /* Contact & Quote Section */
 .contact-section {
   background: var(--surface);
