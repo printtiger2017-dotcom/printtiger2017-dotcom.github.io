@@ -68,6 +68,7 @@
 - `assets/logo-full.png`：榮太整合印刷正式官方橫式 Logo 與標準字（深藍去背版，用於導覽列與聯絡卡片）
 - `assets/logo-full-white.png`：榮太整合印刷正式官方橫式 Logo 與標準字（純白去背版，用於深色頁尾）
 - `assets/favicon.png`：正式官方 `zttp` 標誌分頁圖示
+- `assets/line-qr.png`：榮太整合印刷官方 LINE（`@860zgcrc`）QR Code 掃碼圖示
 - `assets/hero-studio.jpg`：首頁主視覺圖片
 - `assets/service-stickers.jpg`：01 數位貼紙展示圖
 - `assets/service-binding.jpg`：02 影印裝訂展示圖
